@@ -1,0 +1,67 @@
+/**
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+ */
+
+.product-option-info-trigger {
+    cursor: help;
+}
+
+.product-option-info {
+    position: relative;
+}
+
+.product-option-info-dialog {
+    left: 0;
+    position: absolute;
+    top: 0;
+}
+
+.option-info,
+.option-value-info {
+    background-color: #fff;
+    background-size: cover;
+    border: 1px solid #ccc;
+    left: 0;
+    min-height: 234px;
+    position: absolute;
+    top: 3rem;
+    width: 234px;
+    z-index: 30;
+}
+
+/* beside the options, over the gallery */
+@media (min-width: 768px) {
+    .option-info,
+    .option-value-info {
+        left: -250px;
+        top: 0;
+    }
+}
+
+.option-info-content,
+.option-value-info-content {
+    background-color: rgba(255, 255, 255, .85);
+    bottom: 0;
+    left: 0;
+    padding: 10px;
+    position: absolute;
+    right: 0;
+}
+
+.option-info-headline,
+.option-value-info-headline {
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
+.option-info-description,
+.option-value-info-description {
+    font-size: 0.875rem;
+}
+
+.option-info-description a,
+.option-value-info-description a {
+    text-decoration: underline;
+}
